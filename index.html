@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BankTest Application</title>
+</head>
+<body>
+
+<h1>Welcome to BankTest Application</h1>
+
+<h3>Login</h3>
+
+Username:
+<input type="text" id="username">
+
+<br><br>
+
+Password:
+<input type="password" id="password">
+
+<br><br>
+
+<button id="login" onclick="loginUser()">Login</button>
+
+<p id="result"></p>
+
+<script>
+function loginUser() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "1234") {
+        document.getElementById("result").innerHTML = "Login Successful!";
+    }
+    else {
+        document.getElementById("result").innerHTML = "Invalid Username or Password";
+    }
+}
+</script>
+
+</body>
+</html>
